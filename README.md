@@ -1,6 +1,6 @@
 # 📖 Dalil El Muslim | دليل المسلم
 
-\<div align="center">
+<div align="center">
 
 ### Your Islamic Companion, All in One Place
 
@@ -8,10 +8,7 @@ A modern Android application that brings essential Islamic content together in o
 
 
 
-\
-
-
-\</div>
+</div>
 
 ---
 
@@ -19,25 +16,25 @@ A modern Android application that brings essential Islamic content together in o
 
 Explore the application's interface and its main features.
 
-\<div align="center">
+<div align="center">
 
 ### 🏠 Home & Quran
 
-\<img src="screenshots/01_home.jpg" width="24%" alt="Home Screen"/> \<img src="screenshots/02_quran_surah_list.jpg" width="24%" alt="Quran Surah List"/> \<img src="screenshots/03_quran_surah_grid.jpg" width="24%" alt="Quran Surah Grid"/> \<img src="screenshots/04_reciter_selection.jpg" width="24%" alt="Reciter Selection"/>
+<img src="screenshots/01_home.jpg" width="24%" alt="Home Screen"/> <img src="screenshots/02_quran_surah_list.jpg" width="24%" alt="Quran Surah List"/> <img src="screenshots/03_quran_surah_grid.jpg" width="24%" alt="Quran Surah Grid"/> <img src="screenshots/04_reciter_selection.jpg" width="24%" alt="Reciter Selection"/>
 
 ### 🎧 Quran Listening
 
-\<img src="screenshots/05_audio_player.jpg" width="24%" alt="Audio Player"/> \<img src="screenshots/06_background_playback_notification.jpg" width="24%" alt="Background Playback"/>
+<img src="screenshots/05_audio_player.jpg" width="24%" alt="Audio Player"/> <img src="screenshots/06_background_playback_notification.jpg" width="24%" alt="Background Playback"/>
 
 ### 📚 Hadith
 
-\<img src="screenshots/07_hadith_collections.jpg" width="24%" alt="Hadith Collections"/> \<img src="screenshots/08_hadith_reading.jpg" width="24%" alt="Hadith Reading"/> \<img src="screenshots/12_hadith_topics.jpg" width="24%" alt="Hadith Topics"/>
+<img src="screenshots/07_hadith_collections.jpg" width="24%" alt="Hadith Collections"/> <img src="screenshots/08_hadith_reading.jpg" width="24%" alt="Hadith Reading"/> <img src="screenshots/12_hadith_topics.jpg" width="24%" alt="Hadith Topics"/>
 
 ### 🤲 Daily Adhkar
 
-\<img src="screenshots/09_adhkar_categories.jpg" width="24%" alt="Adhkar Categories"/> \<img src="screenshots/10_morning_adhkar.jpg" width="24%" alt="Morning Adhkar"/> \<img src="screenshots/11_after_prayer_adhkar.jpg" width="24%" alt="After Prayer Adhkar"/>
+<img src="screenshots/09_adhkar_categories.jpg" width="24%" alt="Adhkar Categories"/> <img src="screenshots/10_morning_adhkar.jpg" width="24%" alt="Morning Adhkar"/> <img src="screenshots/11_after_prayer_adhkar.jpg" width="24%" alt="After Prayer Adhkar"/>
 
-\</div>
+</div>
 
 ---
 
@@ -174,7 +171,7 @@ Dalil El Muslim aims to provide a simple and accessible Islamic companion while 
 
 ## 👨‍💻 Developer
 
-**Sayed Samir Attia**
+**Sayed Samir**
 
 Android Developer | Kotlin | Jetpack Compose
 
@@ -183,10 +180,10 @@ Android Developer | Kotlin | Jetpack Compose
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### 📖 Dalil El Muslim — دليل المسلم
 
 *Made with ❤️ and Kotlin*
 
-\</div>
+</div>
