@@ -184,6 +184,5 @@ Android Developer | Kotlin | Jetpack Compose
 
 ### 📖 Dalil El Muslim — دليل المسلم
 
-*Made with ❤️ and Kotlin*
 
 </div>
