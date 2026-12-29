@@ -32,7 +32,7 @@ Explore the application's interface and its main features.
 
 ### 🤲 Daily Adhkar
 
-<img src="screenshots/09_adhkar_categories.jpg" width="24%" alt="Adhkar Categories"/> <img src="screenshots/10_morning_adhkar.jpg" width="24%" alt="Morning Adhkar"/> <img src="screenshots/11_after_prayer_adhkar.jpg" width="24%" alt="After Prayer Adhkar"/>
+<img src="screenshots/09_adhkar_categories.jpg" width="24%" alt="Adhkar Categories"/> <img src="screenshots/10_morning_adhkar.jpg" width="24%" alt="Morning Adhkar"/>
 
 </div>
 
